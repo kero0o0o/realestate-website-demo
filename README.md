@@ -2,7 +2,7 @@
 
 A property listings website with live search filters and viewing requests.
 
-**Live demo:** https://kero0o0o.github.io/realestate-website-demo/
+**Live demo:** https://kero0o0o.github.io/realestate-website-demo/ (English version: https://kero0o0o.github.io/realestate-website-demo/?lang=en)
 
 ![cover](cover.png)
 

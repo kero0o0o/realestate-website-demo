@@ -169,6 +169,7 @@ city.onchange=()=>{S.c=city.value;render()};type.onchange=()=>{S.t=type.value;re
 reset.onclick=()=>{S={m:S.m,c:"all",t:"all",r:"all",o:"new"};opts();render()};
 document.getElementById('lang').onclick=()=>{lang=lang=="ar"?"en":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang=="ar"?"rtl":"ltr";document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=T[lang][e.dataset.t]);document.getElementById('lang').textContent=lang=="ar"?"English":"العربية";opts();render()};
 opts();render();
+if(new URLSearchParams(location.search).get('lang')=='en')document.getElementById('lang').click();
 </script>
 </body>
 </html>
